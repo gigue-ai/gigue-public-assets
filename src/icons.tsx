@@ -157,8 +157,9 @@ function GenericConnectorIcon({ className, size = 16 }: IconProps) {
 }
 
 /**
- * Flat wireframe cube — same mark as the Containers sidebar (Lucide Box).
- * Use for static container / artifact inventory, not work objects.
+ * Flat wireframe cube for container / artifact inventory items.
+ * Activity nav uses diagonal inbound/outbound arrows, not this cube.
+ * Not for work objects.
  */
 export function ActivityItemIcon({ className, size = 16 }: IconProps) {
   return (
